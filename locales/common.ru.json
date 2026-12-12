@@ -19,6 +19,24 @@
     "title": "Обучение в срок",
     "completed": "{{completed}} из {{total}}"
   },
+  "myTeam": {
+    "title": "Моя команда",
+    "subtitle": "Состав, статусы, изменения",
+    "items": {
+      "employees": "Сотрудники",
+      "absencesToday": "Отсутствия (сегодня)",
+      "teamChanges": "Изменения в команде"
+    }
+  },
+  "recruitment": {
+    "title": "Подбор",
+    "subtitle": "Вакансии и заявки на подбор",
+    "items": {
+      "openVacancies": "Открытые вакансии",
+      "recruitmentRequests": "Заявки на подбор",
+      "pendingApproval": "На согласовании"
+    }
+  },
   "stringControl": {
     "label": "Содержание"
   },

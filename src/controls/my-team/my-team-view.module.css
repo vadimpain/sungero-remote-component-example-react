@@ -1,0 +1,32 @@
+.widget {
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.subtitle {
+  color: var(--theme_text-secondary, #727272);
+  font-size: var(--theme_font-size-m, 13px);
+  line-height: 1.4;
+}
+
+.arrow {
+  margin-inline-start: 6px;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.item {
+  padding: 8px 0;
+}
+
+.itemName {
+  color: var(--theme_text-primary, #121416);
+  font-size: var(--theme_font-size-l, 15px);
+  line-height: 1.4;
+}
+
+.itemCount {
+  color: var(--theme_text-primary, #121416);
+  font-size: var(--theme_font-size-l, 15px);
+  line-height: 1.4;
+}

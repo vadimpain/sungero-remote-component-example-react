@@ -63,6 +63,32 @@ module.exports = {
       ]
     },
     {
+      name: 'MyTeam',
+      loaders: [
+        {
+          name: 'my-team-cover-loader',
+          scope: 'Cover'
+        }
+      ],
+      displayNames: [
+        { locale: 'en', name: 'My team' },
+        { locale: 'ru', name: 'Моя команда' }
+      ]
+    },
+    {
+      name: 'Recruitment',
+      loaders: [
+        {
+          name: 'recruitment-cover-loader',
+          scope: 'Cover'
+        }
+      ],
+      displayNames: [
+        { locale: 'en', name: 'Recruitment' },
+        { locale: 'ru', name: 'Подбор' }
+      ]
+    },
+    {
       name: 'PerformedWorkDetailsGrid',
       loaders: [
         {

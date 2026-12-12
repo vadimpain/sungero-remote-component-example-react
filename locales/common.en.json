@@ -19,6 +19,24 @@
     "title": "On-time training",
     "completed": "{{completed}} of {{total}}"
   },
+  "myTeam": {
+    "title": "My team",
+    "subtitle": "Composition, statuses, changes",
+    "items": {
+      "employees": "Employees",
+      "absencesToday": "Absences (today)",
+      "teamChanges": "Team changes"
+    }
+  },
+  "recruitment": {
+    "title": "Recruitment",
+    "subtitle": "Vacancies and recruitment requests",
+    "items": {
+      "openVacancies": "Open vacancies",
+      "recruitmentRequests": "Recruitment requests",
+      "pendingApproval": "Pending approval"
+    }
+  },
   "stringControl": {
     "label": "Subject"
   },
