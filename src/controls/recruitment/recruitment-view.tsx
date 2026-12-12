@@ -61,7 +61,10 @@ const RecruitmentView: React.FC<IProps> = ({ data, theme }) => {
       theme={{
         algorithm,
         token: {
-          fontFamily: 'var(--theme_font-family, -apple-system, "Segoe UI", sans-serif)'
+          fontFamily: 'var(--theme_font-family, -apple-system, "Segoe UI", sans-serif)',
+          colorLink: 'var(--theme_text-primary, #121416)',
+          colorLinkHover: 'var(--theme_text-primary, #121416)',
+          colorLinkActive: 'var(--theme_text-primary, #121416)'
         }
       }}
     >
@@ -83,7 +86,6 @@ const RecruitmentView: React.FC<IProps> = ({ data, theme }) => {
               target='_blank'
               rel='noopener noreferrer'
               style={{
-                color: 'var(--theme_primary, #0054a0)',
                 fontSize: 'var(--theme_font-size-xl, 18px)',
                 fontWeight: 'var(--theme_font-weight-bold, 600)',
                 lineHeight: 1.3
