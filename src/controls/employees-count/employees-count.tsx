@@ -93,6 +93,7 @@ const EmployeesCount: React.FC<IProps> = ({ initialContext, api }) => {
       count={count}
       isLoading={isLoading}
       hasError={hasError}
+      theme={context.theme}
       onRetry={handleRetry}
     />
   );
