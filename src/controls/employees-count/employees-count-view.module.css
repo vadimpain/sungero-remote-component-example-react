@@ -1,0 +1,92 @@
+.widget {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 64px;
+  padding: 10px 14px;
+  overflow: hidden;
+  border: 1px solid var(--theme_border-color-dark, #d9d9de);
+  border-radius: 4px;
+  font-family: var(--theme_font-family, -apple-system, 'Segoe UI', sans-serif);
+  color: var(--theme_text-primary, #121416);
+  background-color: var(--theme_hover, #f7f7f8);
+}
+
+.widget:hover {
+  background-color: var(--theme_hovered-button-background, #ecedf0);
+}
+
+.icon {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: var(--theme_primary-contrast, #ffffff);
+  background-color: var(--theme_primary, #0054a0);
+}
+
+.icon svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.value {
+  overflow-wrap: anywhere;
+  font-size: 28px;
+  font-weight: var(--theme_font-weight-bold, 600);
+  line-height: 1.1;
+}
+
+.title {
+  margin-top: 2px;
+  color: var(--theme_text-secondary, #727272);
+  font-size: var(--theme_font-size-m, 13px);
+}
+
+.hint {
+  margin-top: 2px;
+  color: var(--theme_text-secondary, #727272);
+  font-size: var(--theme_font-size-xs, 11px);
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+  color: var(--theme_text-secondary, #727272);
+  font-size: var(--theme_font-size-xs, 11px);
+}
+
+.retry {
+  padding: 2px 8px;
+  border: 1px solid var(--theme_button-border-color, #dfe0e3);
+  border-radius: 3px;
+  color: var(--theme_text-primary, #121416);
+  background-color: var(--theme_button-background, #f7f7f8);
+  font-family: inherit;
+  font-size: var(--theme_font-size-xs, 11px);
+  cursor: pointer;
+}
+
+.retry:hover {
+  background-color: var(--theme_hovered-button-background, #ecedf0);
+}
+
+.retry:focus {
+  outline: 2px solid var(--theme_focused-editor-border-color, #0054a0);
+  outline-offset: 1px;
+}

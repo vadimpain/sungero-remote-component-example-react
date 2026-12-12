@@ -24,6 +24,19 @@ module.exports = {
       ]
     },
     {
+      name: 'EmployeesCount',
+      loaders: [
+        {
+          name: 'employees-count-cover-loader',
+          scope: 'Cover'
+        }
+      ],
+      displayNames: [
+        { locale: 'en', name: 'Employees count' },
+        { locale: 'ru', name: 'Количество сотрудников' }
+      ]
+    },
+    {
       name: 'PerformedWorkDetailsGrid',
       loaders: [
         {

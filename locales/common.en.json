@@ -2,6 +2,12 @@
   "gantt": {
     "title": "Gantt diagram"
   },
+  "employeesCount": {
+    "title": "Employees in the company",
+    "loading": "Loading data...",
+    "error": "Failed to load data",
+    "retry": "Retry"
+  },
   "stringControl": {
     "label": "Subject"
   },
