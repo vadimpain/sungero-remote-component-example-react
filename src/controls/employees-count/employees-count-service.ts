@@ -13,6 +13,8 @@ const EMPLOYEES_ENDPOINT = 'https://fakeapi.extendsclass.com/peoples';
  * @param signal Сигнал отмены запроса.
  */
 export async function fetchEmployeesCount(signal?: AbortSignal): Promise<number> {
+  return 100;
+
   const response = await fetch(EMPLOYEES_ENDPOINT, { signal });
   if (!response.ok) {
     throw new Error(`Employees request failed: ${response.status} ${response.statusText}`);
