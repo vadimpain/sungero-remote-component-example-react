@@ -89,6 +89,19 @@ module.exports = {
       ]
     },
     {
+      name: 'MyTeamDashboard',
+      loaders: [
+        {
+          name: 'my-team-dashboard-cover-loader',
+          scope: 'Cover'
+        }
+      ],
+      displayNames: [
+        { locale: 'en', name: 'My team dashboard' },
+        { locale: 'ru', name: 'Моя команда (обзор)' }
+      ]
+    },
+    {
       name: 'PerformedWorkDetailsGrid',
       loaders: [
         {

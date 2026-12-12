@@ -13,6 +13,8 @@ const TEAM_PAGE_URL = 'https://aura.npo-comp.ru/';
 interface IProps {
   data: IMyTeamData;
   theme: Theme;
+  /** Показывать заголовок карточки. В общем виджете он скрывается, т.к. заголовок уже есть снаружи. */
+  showTitle?: boolean;
 }
 
 interface ITeamListItem {
@@ -23,7 +25,7 @@ interface ITeamListItem {
   color: string;
 }
 
-const MyTeamView: React.FC<IProps> = ({ data, theme }) => {
+const MyTeamView: React.FC<IProps> = ({ data, theme, showTitle = true }) => {
   const { t } = useTranslation();
   const algorithm = theme === Theme.Default ? antdTheme.defaultAlgorithm : antdTheme.darkAlgorithm;
 
@@ -76,19 +78,21 @@ const MyTeamView: React.FC<IProps> = ({ data, theme }) => {
       >
         <Flex vertical={true} gap={12}>
           <Flex vertical={true} gap={2}>
-            <Typography.Link
-              href={TEAM_PAGE_URL}
-              target='_blank'
-              rel='noopener noreferrer'
-              style={{
-                fontSize: 'var(--theme_font-size-xl, 18px)',
-                fontWeight: 'var(--theme_font-weight-bold, 600)',
-                lineHeight: 1.3
-              }}
-            >
-              {t('myTeam.title')}
-              <RightOutlined className={styles.arrow} />
-            </Typography.Link>
+            {showTitle ? (
+              <Typography.Link
+                href={TEAM_PAGE_URL}
+                target='_blank'
+                rel='noopener noreferrer'
+                style={{
+                  fontSize: 'var(--theme_font-size-xl, 18px)',
+                  fontWeight: 'var(--theme_font-weight-bold, 600)',
+                  lineHeight: 1.3
+                }}
+              >
+                {t('myTeam.title')}
+                <RightOutlined className={styles.arrow} />
+              </Typography.Link>
+            ) : null}
             <Typography.Text type='secondary' className={styles.subtitle}>
               {t('myTeam.subtitle')}
             </Typography.Text>
