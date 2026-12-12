@@ -1,0 +1,13 @@
+{
+  "total": 3,
+  "reasons": [
+    {
+      "code": "sickLeave",
+      "count": 2
+    },
+    {
+      "code": "vacation",
+      "count": 1
+    }
+  ]
+}

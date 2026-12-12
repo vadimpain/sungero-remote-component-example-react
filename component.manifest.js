@@ -37,6 +37,58 @@ module.exports = {
       ]
     },
     {
+      name: 'AbsentEmployees',
+      loaders: [
+        {
+          name: 'absent-employees-cover-loader',
+          scope: 'Cover'
+        }
+      ],
+      displayNames: [
+        { locale: 'en', name: 'Absent employees' },
+        { locale: 'ru', name: 'Отсутствующие сотрудники' }
+      ]
+    },
+    {
+      name: 'OnTimeTraining',
+      loaders: [
+        {
+          name: 'on-time-training-cover-loader',
+          scope: 'Cover'
+        }
+      ],
+      displayNames: [
+        { locale: 'en', name: 'On-time training' },
+        { locale: 'ru', name: 'Обучение в срок' }
+      ]
+    },
+    {
+      name: 'MyTeam',
+      loaders: [
+        {
+          name: 'my-team-cover-loader',
+          scope: 'Cover'
+        }
+      ],
+      displayNames: [
+        { locale: 'en', name: 'My team' },
+        { locale: 'ru', name: 'Моя команда' }
+      ]
+    },
+    {
+      name: 'Recruitment',
+      loaders: [
+        {
+          name: 'recruitment-cover-loader',
+          scope: 'Cover'
+        }
+      ],
+      displayNames: [
+        { locale: 'en', name: 'Recruitment' },
+        { locale: 'ru', name: 'Подбор' }
+      ]
+    },
+    {
       name: 'PerformedWorkDetailsGrid',
       loaders: [
         {

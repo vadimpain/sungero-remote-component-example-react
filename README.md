@@ -61,6 +61,10 @@ npm run start:dev:standalone
 - StringControl — редактор строкового свойства
 - Gantt — диаграмма Ганта
 - EmployeesCount — количество сотрудников в компании
+- AbsentEmployees — отсутствующие сегодня сотрудники
+- OnTimeTraining — доля сотрудников, прошедших обучение в срок
+- MyTeam — сводка по моей команде
+- Recruitment — сводка по подбору
 - ActionsPanel — панель действий обложки
 
 # Отладка с реальным хостом
