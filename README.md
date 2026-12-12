@@ -64,6 +64,7 @@ npm run start:dev:standalone
 - AbsentEmployees — отсутствующие сегодня сотрудники
 - OnTimeTraining — доля сотрудников, прошедших обучение в срок
 - MyTeam — сводка по моей команде
+- MyTeamDashboard — общий виджет «Моя команда»
 - Recruitment — сводка по подбору
 - ActionsPanel — панель действий обложки
 

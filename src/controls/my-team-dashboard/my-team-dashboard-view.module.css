@@ -1,0 +1,16 @@
+.widget {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.arrow {
+  margin-inline-start: 6px;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.largeItem {
+  flex: 1 1 320px;
+  min-width: 0;
+  max-width: 360px;
+}
