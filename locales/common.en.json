@@ -8,6 +8,17 @@
     "error": "Failed to load data",
     "retry": "Retry"
   },
+  "absentEmployees": {
+    "title": "Absent today",
+    "reasons": {
+      "sickLeave": "{{count}} on sick leave",
+      "vacation": "{{count}} on vacation"
+    }
+  },
+  "onTimeTraining": {
+    "title": "On-time training",
+    "completed": "{{completed}} of {{total}}"
+  },
   "stringControl": {
     "label": "Subject"
   },

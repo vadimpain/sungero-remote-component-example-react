@@ -1,0 +1,22 @@
+.widget {
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.info {
+  min-width: 0;
+}
+
+.title {
+  margin-top: 2px;
+  color: var(--theme_text-secondary, #727272);
+  font-size: var(--theme_font-size-m, 13px);
+  line-height: 1.4;
+}
+
+.description {
+  margin-top: 2px;
+  color: var(--theme_text-secondary, #727272);
+  font-size: var(--theme_font-size-xs, 11px);
+  line-height: 1.4;
+}

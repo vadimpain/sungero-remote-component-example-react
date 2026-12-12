@@ -1,0 +1,19 @@
+import {
+  ControlCleanupCallback,
+  ILoaderArgs,
+  IRemoteComponentCoverApi
+} from '@directum/sungero-remote-component-types';
+import { createRoot } from 'react-dom/client';
+
+import AbsentEmployees from '../controls/absent-employees/absent-employees';
+
+export default (args: ILoaderArgs): Promise<ControlCleanupCallback> => {
+  const root = createRoot(args.container);
+  root.render(
+    <AbsentEmployees
+      initialContext={args.initialContext}
+      api={args.api as IRemoteComponentCoverApi}
+    />
+  );
+  return Promise.resolve(() => root.unmount());
+};

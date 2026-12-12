@@ -8,6 +8,17 @@
     "error": "Не удалось загрузить данные",
     "retry": "Повторить"
   },
+  "absentEmployees": {
+    "title": "Отсутствуют сегодня",
+    "reasons": {
+      "sickLeave": "{{count}} на больничном",
+      "vacation": "{{count}} в отпуске"
+    }
+  },
+  "onTimeTraining": {
+    "title": "Обучение в срок",
+    "completed": "{{completed}} из {{total}}"
+  },
   "stringControl": {
     "label": "Содержание"
   },
