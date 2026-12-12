@@ -8,7 +8,7 @@ import { IMyTeamData } from './types';
 import styles from './my-team-view.module.css';
 
 // TODO: укажите реальный адрес страницы команды.
-const TEAM_PAGE_URL = 'https://example.com/team';
+const TEAM_PAGE_URL = 'https://aura.npo-comp.ru/';
 
 interface IProps {
   data: IMyTeamData;

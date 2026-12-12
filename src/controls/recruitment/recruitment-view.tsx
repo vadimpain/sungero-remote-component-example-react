@@ -13,7 +13,7 @@ import { IRecruitmentData } from './types';
 import styles from './recruitment-view.module.css';
 
 // TODO: укажите реальный адрес страницы подбора.
-const RECRUITMENT_PAGE_URL = 'https://example.com/recruitment';
+const RECRUITMENT_PAGE_URL = 'https://aura.npo-comp.ru/';
 
 interface IProps {
   data: IRecruitmentData;
